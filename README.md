@@ -1,16 +1,38 @@
-## Hi there 👋
+# 杨昌耀
 
-<!--
-**yangchangyao/yangchangyao** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**医学信息工程 · 2026 届本科 · 医疗信息化 / 运维实施 / 技术支持**
 
-Here are some ideas to get you started:
+📍 贵州 · 贵阳（可接受贵州省内及外地机会）
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 关于我
+
+遵义医科大学 **医学信息工程** 专业 2026 届本科毕业生。在遵义市妇幼保健院信息科和院办公室实习 4 个月，做过医院核心业务系统的日常巡检和一线终端支持，熟悉医疗 IT 的现场节奏；能用 SQL、Python 处理数据，也能把台账、公文、会议这类事务性工作做细做扎实。
+
+目前正在寻找**医疗信息化、系统运维、实施顾问、技术支持、行政助理**等方向的长期稳定岗位，到岗时间灵活。
+
+## 技能
+
+| 方向 | 内容 |
+| --- | --- |
+| 系统运维 | HIS、LIS、电子病历等医院核心系统日常巡检；电脑、外设、网络故障排查 |
+| 数据处理 | SQL 查询、Python 脚本、Excel / WPS 数据统计与台账整理 |
+| 办公协作 | 公文写作、会议统筹、跨科室沟通对接、资料归档 |
+
+## 经历
+
+### 遵义市妇幼保健院 · 信息科 / 院办公室 实习（2025.07 – 2025.11）
+
+- 负责 HIS、LIS、电子病历等核心系统巡检，处理电脑与网络故障，累计解决一线问题 **120 余次**
+- 归档运维台账 **300 余份**，准确率 **99% 以上**
+- 对接 **16 个科室**，撰写公文 **28 份**，统筹会议 **12 场**
+
+### 遵义医科大学学生计算机网络协会 · 技术运维部干事（2023.05 – 2025.06）
+
+- 参与组织义务维修 **80 余次**，开展技术讲座 **3 场**
+
+## 联系方式
+
+- 邮箱：3264522526@qq.com
+- 个人主页：https://yangchangyao.github.io/
